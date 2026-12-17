@@ -9,7 +9,7 @@
 
 ### 🌐 个人求职作品集主页
 
-👉 **在线访问**：[https://lin060924.github.io](https://lin060924.github.io)（温暖手账风纯静态站点，免登录、零追踪、直接体验在线交互）
+👉 **在线访问**：[https://lin060924.github.io](https://lin060924.github.io)
 
 ---
 
